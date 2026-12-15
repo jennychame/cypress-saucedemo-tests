@@ -1,0 +1,23 @@
+{
+  "name": "beon-entrevista",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^16.5.1",
+    "typescript": "^7.0.2"
+  }, 
+  "scripts":{
+    "cy:open": "npx cypress open",
+    "cy:open:e2e": "cypress open -- e2e",
+    "cy:run": "cypress run",
+    "cy:run:e2e": "cypress run --e2e"
+  }
+}
